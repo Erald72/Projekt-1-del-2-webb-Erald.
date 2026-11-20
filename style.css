@@ -1,0 +1,13 @@
+header{
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color:  #780088;
+    border-radius: 30px;
+}
+
+body{
+    background-color: #470050;
+}
+
