@@ -20,4 +20,29 @@ body{
     margin: auto;
 }
 
+main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.bilder {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+article {
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+article img {
+    width: 20vw;
+    height: 21vw;
+    border-radius: 20px;
+}
 
