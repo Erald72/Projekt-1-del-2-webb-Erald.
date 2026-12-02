@@ -7,6 +7,13 @@ header{
     border-radius: 30px;
 }
 
+header h1{
+    margin: 10px;
+}
+
+
+
+
 body{
     background-color: #470050;
 }
@@ -15,7 +22,7 @@ body{
     display: flex;
     flex-direction: row;
     justify-content: center;
-    width: 30vw;
+    width: 25vw;
     height: auto;
     margin: auto;
 }
@@ -23,27 +30,37 @@ body{
 main {
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
-    margin-top: 30px;
+    justify-content: center;
+    margin-top: 0.1px;
+
 }
 
 .bilder {
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
-    gap: 20px;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
 }
 
 article {
     text-align: center;
-    padding: 10px;
-    border-radius: 20px;
+    padding: 5px;
+    border-radius: 30px;
+   
 }
 
 article img {
-    width: 20vw;
-    height: 21vw;
+    width: 16vw;
+    height: 17vw;
     border-radius: 20px;
+    object-fit: cover;
+}
+
+article ol{
+    text-align: left;
+    padding-left: 25px;
+    font-size: 14px;
 }
 
 footer{
@@ -52,5 +69,6 @@ footer{
     justify-content: center;
     background-color:  #780088;
     border-radius: 30px;
+    height: 4vw;
 }
 
